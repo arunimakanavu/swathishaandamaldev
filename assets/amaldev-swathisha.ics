@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Swathisha and Amaldev//Wedding//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:amaldev-swathisha-wedding-20270131@example.com
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Asia/Kolkata:20270131T100000
+DTEND;TZID=Asia/Kolkata:20270131T110000
+SUMMARY:Wedding Muhurtham — Swathisha weds Amaldev
+LOCATION:Dream Palace Auditorium, Thaliparamba, Kannur, Kerala
+DESCRIPTION:Join us for the wedding ceremony of Swathisha and Amaldev.
+END:VEVENT
+END:VCALENDAR
