@@ -137,6 +137,56 @@ main{opacity:0;transition:opacity .8s ease}main.revealed{opacity:1}.hero{padding
   #envelope-screen .open-hint{margin-top:18px!important}
 }
 
+
+/* Bride-side mobile envelope alignment: keep the envelope centred throughout opening. */
+@media (max-width: 600px) {
+  #envelope-screen {
+    box-sizing: border-box !important;
+    width: 100% !important;
+    min-height: 100vh !important;
+    min-height: 100svh !important;
+    height: 100vh !important;
+    height: 100svh !important;
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+    display: grid !important;
+    place-items: center !important;
+    overflow: hidden !important;
+  }
+  #envelope-screen .envelope-stage {
+    box-sizing: border-box !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    transform: none !important;
+  }
+  #envelope-screen .envelope {
+    box-sizing: border-box !important;
+    position: relative !important;
+    left: auto !important;
+    right: auto !important;
+    align-self: center !important;
+    width: min(100%, calc(100vw - 48px)) !important;
+    max-width: 100% !important;
+    height: clamp(210px, 58vw, 270px) !important;
+    margin: 0 auto !important;
+    transform: none !important;
+    flex: 0 0 auto !important;
+  }
+  #envelope-screen .envelope-kicker,
+  #envelope-screen .open-hint,
+  #envelope-screen .open-button {
+    align-self: center !important;
+    text-align: center !important;
+  }
+}
+
 </style>
 </head>
 <body>
