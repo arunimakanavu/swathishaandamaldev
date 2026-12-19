@@ -97,6 +97,46 @@ main{opacity:0;transition:opacity .8s ease}main.revealed{opacity:1}.hero{padding
   .hero-copy .intro{max-width:100%;line-height:1.65}
 }
 
+
+/* Final envelope centring override — desktop and mobile */
+#envelope-screen{
+  position:fixed!important; inset:0!important;
+  width:100vw!important; height:100vh!important; height:100dvh!important;
+  margin:0!important; padding:20px!important;
+  display:flex!important; align-items:center!important; justify-content:center!important;
+  box-sizing:border-box!important; overflow:hidden!important;
+}
+#envelope-screen .envelope-stage{
+  position:relative!important; inset:auto!important;
+  left:auto!important; right:auto!important; top:auto!important; bottom:auto!important;
+  width:100%!important; max-width:760px!important; margin:0 auto!important; padding:0!important;
+  display:flex!important; flex-direction:column!important;
+  align-items:center!important; justify-content:center!important;
+  text-align:center!important; transform:none!important;
+}
+#envelope-screen .envelope{
+  position:relative!important; left:auto!important; right:auto!important;
+  top:auto!important; bottom:auto!important; display:block!important;
+  width:min(660px,calc(100vw - 48px))!important; max-width:100%!important;
+  height:clamp(210px,42vw,360px)!important; margin:0 auto!important;
+  transform:none!important; flex:0 1 auto!important;
+}
+#envelope-screen .envelope-kicker,
+#envelope-screen .open-hint,
+#envelope-screen .open-button{
+  align-self:center!important; text-align:center!important;
+}
+@media(max-width:600px){
+  #envelope-screen{padding:16px!important}
+  #envelope-screen .envelope-stage{width:100%!important}
+  #envelope-screen .envelope{
+    width:calc(100vw - 40px)!important;
+    height:clamp(190px,58vw,250px)!important;
+  }
+  #envelope-screen .envelope-kicker{margin-bottom:18px!important}
+  #envelope-screen .open-hint{margin-top:18px!important}
+}
+
 </style>
 </head>
 <body>
