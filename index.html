@@ -72,6 +72,31 @@ main{opacity:0;transition:opacity .8s ease}main.revealed{opacity:1}.hero{padding
 .closing.visible{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){#mainContent,.gallery .photo-card,.event-section .section-head,.event-section .event-layout,.countdown,#families .families,.closing{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}}
 
+
+/* Text-only hero: centred composition after removing the portrait */
+.hero{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:center!important;
+  text-align:center!important;
+  min-height:600px;
+  padding:86px 0 92px!important;
+}
+.hero-copy{
+  width:min(100%,680px);
+  margin:0 auto!important;
+  text-align:center!important;
+}
+.hero-copy .intro{max-width:520px}
+.hero-copy h1{margin:22px 0}
+@media(max-width:760px){
+  .hero{min-height:unset;padding:68px 0 72px!important}
+  .hero-copy{padding:0 4px!important}
+  .hero-copy h1{font-size:clamp(2.8rem,11vw,4rem)!important}
+  .hero-copy .intro{max-width:100%;line-height:1.65}
+}
+
 </style>
 </head>
 <body>
@@ -90,9 +115,9 @@ main{opacity:0;transition:opacity .8s ease}main.revealed{opacity:1}.hero{padding
   <button class="open-button" id="openButton" aria-label="Open invitation">↗</button>
  </div>
 </div>
-<header class="wrap nav"><div class="monogram">A <span style="color:var(--rose)">×</span> S</div><nav><a href="#our-story">OUR STORY</a><a href="#wedding">WEDDING</a><a href="#families">FAMILIES</a></nav><a class="pill" style="padding:8px 14px" href="#wedding">Wedding details</a></header>
+<header class="wrap nav"><div class="monogram">S <span style="color:var(--rose)">×</span> A</div><nav><a href="#our-story">OUR STORY</a><a href="#wedding">WEDDING</a><a href="#families">FAMILIES</a></nav><a class="pill" style="padding:8px 14px" href="#wedding">Wedding details</a></header>
 <main id="mainContent">
-<section class="wrap hero"><div class="hero-art"><img src="assets/advocate-couple-sketch.webp" alt="Loose graphite pencil illustration of Swathisha and Amaldev in advocate robes, with law books and scales of justice"></div><div class="hero-copy"><div class="eyebrow">A love story, beautifully written</div><div class="smallcaps">Two advocates · Two journeys</div><h1>Swathisha <span class="amp">&amp;</span><br>Amaldev</h1><div class="rule"></div><p class="tagline">One lifetime together.</p><p class="intro">We are delighted to invite you to celebrate our wedding and the beginning of our life together. Your presence and blessings would mean the world to us.</p><a class="pill" href="#our-story">A little about us ↓</a></div></section>
+<section class="wrap hero"><div class="hero-copy"><div class="eyebrow">A love story, beautifully written</div><div class="smallcaps">Two hearts · One journey</div><h1>Swathisha <span class="amp">&amp;</span><br>Amaldev</h1><div class="rule"></div><p class="tagline">One lifetime together.</p><p class="intro">We are delighted to invite you to celebrate our wedding and the beginning of our life together. Your presence and blessings would mean the world to us.</p><a class="pill" href="#our-story">A little about us ↓</a></div></section>
 <section class="section" id="our-story"><div class="wrap"><div class="section-head fade"><div class="eyebrow">A few moments from our story</div><h2>Our favourite chapters</h2><p>Little moments, big memories — and a future we cannot wait to begin.</p></div><div class="gallery"><figure class="photo-card fade"><img src="assets/our-moment-lakeside.webp" alt="Swathisha and Amaldev sharing a quiet moment by a lake"><figcaption>We have found our favourite view in each other.</figcaption></figure><figure class="photo-card fade"><img src="assets/our-moment-selfie.webp" alt="A happy close-up photograph of Swathisha and Amaldev"><figcaption>Little everyday moments are our favourite memories.</figcaption></figure><figure class="photo-card fade"><img src="assets/our-moment-traditional.webp" alt="Swathisha and Amaldev in traditional Kerala wedding attire"><figcaption>And now, we look forward to the next chapter.</figcaption></figure></div><p class="photo-hint">Tap a photograph to take a closer look</p><p class="first-person fade">We have found in each other a companion for every argument, every adventure and every quiet moment in between. Now, we would love to celebrate the next chapter with you.</p></div></section>
 
 <section class="event-section" id="wedding"><div class="wrap"><div class="section-head fade"><div class="eyebrow">The beginning of our forever</div><h2>Our wedding</h2><p>Please join us as we begin this new chapter together.</p></div><div class="event-layout reverse fade"><div class="event-info"><div class="eyebrow">The auspicious hour</div><h2>31 January 2027</h2><div class="date">Sunday</div><div class="time">Muhurtham · 10:00 AM – 11:00 AM</div><div class="venue"><strong>Dream Palace Auditorium</strong><br>Thaliparamba<br><small>Kannur, Kerala</small></div><a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Dream+Palace+Auditorium+Thaliparamba+Kannur">OPEN DIRECTIONS ↗</a></div><div class="mapbox"><iframe title="Map to Dream Palace Auditorium, Thaliparamba, Kannur" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Dream%20Palace%20Auditorium%2C%20Thaliparamba%2C%20Kannur&t=&z=14&ie=UTF8&iwloc=&output=embed"></iframe></div></div></div></section>
