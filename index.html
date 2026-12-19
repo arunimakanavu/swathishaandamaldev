@@ -138,25 +138,27 @@ main{opacity:0;transition:opacity .8s ease}main.revealed{opacity:1}.hero{padding
 }
 
 
-/* Bride-side mobile envelope alignment: keep the envelope centred throughout opening. */
+/* Mobile fix: anchor the whole intro to the actual viewport centre. */
 @media (max-width: 600px) {
   #envelope-screen {
-    box-sizing: border-box !important;
-    width: 100% !important;
-    min-height: 100vh !important;
-    min-height: 100svh !important;
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
     height: 100vh !important;
     height: 100svh !important;
-    padding-left: 16px !important;
-    padding-right: 16px !important;
-    display: grid !important;
-    place-items: center !important;
+    box-sizing: border-box !important;
+    padding: 16px !important;
+    display: block !important;
     overflow: hidden !important;
   }
   #envelope-screen .envelope-stage {
-    box-sizing: border-box !important;
-    width: 100% !important;
-    max-width: 100% !important;
+    position: absolute !important;
+    left: 50% !important;
+    top: 50% !important;
+    right: auto !important;
+    bottom: auto !important;
+    width: calc(100vw - 32px) !important;
+    max-width: 520px !important;
     margin: 0 !important;
     padding: 0 !important;
     display: flex !important;
@@ -164,14 +166,12 @@ main{opacity:0;transition:opacity .8s ease}main.revealed{opacity:1}.hero{padding
     align-items: center !important;
     justify-content: center !important;
     text-align: center !important;
-    transform: none !important;
+    transform: translate(-50%, -50%) !important;
   }
   #envelope-screen .envelope {
-    box-sizing: border-box !important;
     position: relative !important;
     left: auto !important;
     right: auto !important;
-    align-self: center !important;
     width: min(100%, calc(100vw - 48px)) !important;
     max-width: 100% !important;
     height: clamp(210px, 58vw, 270px) !important;
